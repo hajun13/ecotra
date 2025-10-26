@@ -1,0 +1,92 @@
+[
+  {
+    "name": "방태진",
+    "position": "연구위원",
+    "major": "수산경영학",
+    "research": "해양수산업 정책",
+    "email": "",
+    "note": "",
+    "id": 1
+  },
+  {
+    "name": "최재선",
+    "position": "책임연구원",
+    "major": "법학",
+    "research": "해양법, 국제법",
+    "email": "",
+    "note": "",
+    "id": 2
+  },
+  {
+    "id": 3,
+    "name": "백정구",
+    "position": "책임연구원",
+    "major": "",
+    "research": "",
+    "email": "platoon109@ecotra.kr",
+    "note": ""
+  },
+  {
+    "name": "염기웅",
+    "position": "수석연구원",
+    "major": "우주항공/해양공학",
+    "research": "에너지 장비, 터보기기, 유체역학",
+    "email": "giung.yum@gmail.com",
+    "note": "",
+    "id": 4
+  },
+  {
+    "id": 5,
+    "name": "박보임",
+    "position": "연구원",
+    "major": "수산경영학",
+    "research": "수산경영, 국제무역",
+    "email": "qhdla9365@ecotra.kr",
+    "note": ""
+  },
+  {
+    "name": "박헌수",
+    "position": "책임연구원",
+    "major": "경영과학/행정학",
+    "research": "미래안보전략, 해양권익",
+    "email": "",
+    "note": "",
+    "id": 6
+  },
+  {
+    "name": "황선일",
+    "position": "수석연구원",
+    "major": "경영학",
+    "research": "SCM, 국제물류, ESG전략",
+    "email": "",
+    "note": "",
+    "id": 7
+  },
+  {
+    "id": 8,
+    "name": "김승현",
+    "position": "연구원",
+    "major": "무역실무",
+    "research": "",
+    "email": "kim6874@hanmail.net",
+    "note": ""
+  },
+  {
+    "name": "양현호",
+    "position": "연구원",
+    "major": "기계공학",
+    "research": "열관리, 에너지",
+    "email": "",
+    "note": "",
+    "id": 9
+  },
+  {
+    "name": "이호갑",
+    "position": "고문",
+    "major": "사회복지학",
+    "research": "노인복지, 보건",
+    "email": "leehokap@naver.com",
+    "note": "",
+    "id": 10
+  }
+]
